@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: 'Kalpixk (Wasm-Kalpixk_IA_DevOps): Client-Side Defensive SIEM Engine with Rust/WASM and
+  WIT'
+message: Si utilizas Kalpixk (Wasm-Kalpixk_IA_DevOps) o su arquitectura, cita el software con
+  estos metadatos.
+type: software
+authors:
+- family-names: Juárez Alvarado
+  given-names: Julián Alexander
+  alias: JAJA.DEV
+  city: Cancún
+  country: MX
+  website: https://julianjuarezmx01.github.io/
+repository-code: https://github.com/JULIANJUAREZMX01/Wasm-Kalpixk_IA_DevOps
+url: https://julianjuarezmx01.github.io/proyectos/kalpixk/
+abstract: Motor SIEM defensivo que procesa eventos y extrae características mediante Rust y
+  WebAssembly. El contrato WIT define el intercambio de datos con el entorno anfitrión.
+keywords:
+- rust
+- webassembly
+- wit
+- siem
+- cybersecurity
+- blue-team
+- devsecops
+- edge-computing
+- jaja-dev
